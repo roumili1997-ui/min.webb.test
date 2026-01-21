@@ -1,0 +1,59 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body { 
+            background-color: rgb(113, 192, 209);
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif, sans-serif;
+        }
+        ul {
+    list-style: none;
+    padding: 0;
+}
+
+li::before {
+    content: "♥ ";
+    color: hotpink;
+}
+    </style>
+</head>
+
+<body>
+    <body style="background-color: rgb(113, 192, 209);"></body>
+   <h1 style="background-color:rgb(220, 144, 196);">Välkommen till info om Sarah Roumili</h1>
+   <h1 style="border:2px solid Violet;">Nedan finns lite info om mig:</h1>
+    <p>Jag heter Sarah Roumili och jag är 28 år gammal. 
+        <br/>
+        Jag bor i södra Spanien som många av er kanske vet och har gjort det i 4 år nu.
+        <br/>
+    Har tidigare studerat programmering 1 via komvux och det är så jag lärt mig koda, 
+    <br/>
+    sedan har jag väl suttit lite på fritiden och bara lekt runt lite med koder. <portal></portal></p> 
+        <br/>
+        <b>Vad jag är bra på:</b>
+
+<ul>
+    <li>Kommunicera</li>
+    <li>Vara trevlig</li>
+    <li>Rolig</li>
+    <li>Dricka cerveza på stranden</li>
+</ul>
+    </p>
+      <br/>
+    <p>För att återgå till mina klasskompisars sida: </p>
+    <a href="index.html">Startsida</a>
+    <p></p>
+    <a href="https://github.com/roumili1997-ui" target="_blank">Min GitHub profil</a>
+    <br/>
+    <img 
+  src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  alt="Beach with palm trees"
+  width="860"
+>
+</body>
+</html>
